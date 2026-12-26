@@ -477,6 +477,47 @@ instruction about one thread. It now sits visibly narrower than the class
 rule, and the class rule wins by default: a failed-payment notice is labelled
 Needs-Payment and gets a task unless Eriks says otherwise for that item.
 
+**ANSWERED 2026-12-24 by Eriks — a batch of `[Needs Eriks]` questions, applied
+2026-12-26 by the 00:59 UTC cloud sweep (Step 0 § 4; earlier sweeps had skipped
+§ 4 "by omission", so the answers sat unapplied for about 40 hours).** Eriks
+posted each in the task's comments between 09:09 and 09:20 UTC. His words are
+quoted; each decides the *class* for that sender's mail, and labels are never
+changed retroactively. Where his answer was one word, it is read as the option
+of that name in the task.
+
+| Sender / class | Task | Eriks's words | Rule now |
+|---|---|---|---|
+| Luminor credit-decision mail (`luminorgroup.com`) | `6hhRg44J9FPcvPQQ` | *"This was reply/do"* | Reply/Do |
+| E. Gulbja Laboratorija survey (`info@egl.lv`) | `6hhgvWC82pWhCrMx` | *"Promotions/Ads"* | Promotions & Ads |
+| Vendor welcome mail: Supabase, Apple Ads, ElevenLabs | `6hhwj9j9WmR9JrPQ` | *"Can keep it unlabelled for now"* | stays unlabelled (default confirmed, "for now") |
+| Lidl Arena / My Academy forwards (`lidlarena.lv`) | `6hhxfXFwgfMpWh8x` | *"Needs Payment"* | Needs-Payment + payment task |
+| Google Search Console (`sc-noreply@google.com`) | `6hjGX4PPv2qgvwcQ` | *"unlabelled for now"* | stays unlabelled |
+| VID EDS (`vid.eds@vid.gov.lv`) | `6hjQX4j2m44CGXpx` | *"Reply/Do"* | Reply/Do |
+| Google Play test subscription mail (`googleplay-noreply@google.com`) | `6hm2PQG5cGmfxM6x` | *"Receipts"* | Receipts & Subscriptions |
+| Google One / AI Plus plan-change (`googleone-noreply@google.com`) | `6hm3gJgwH3jxp2rx` | *"Newsletters"* | Newsletters & Learning |
+| Apple Developer (`developer@insideapple.apple.com`) | `6hm4cHHQ7pGF984Q` | *"Reply.Do"* | Reply/Do |
+| OpenAI notices (`noreply@email.openai.com`) | `6hm8gqRhwCJ7cPjQ` | *"Newsletters"* | Newsletters & Learning |
+| Dolomiti Superski refund/credit notice | `6hmJcf3V5PVcvPxx` | *"Reply/Do"* | Reply/Do (that notice; its marketing mail stays Promotions) |
+| Vendor terms/policy-change notices (PayPal, Revolut, HSBC, eToro, Airbnb host, Etsy, MyHeritage) | `6hmJwpVChwfhGhCQ` | *"Newsletter / Learning"* | Newsletters & Learning |
+| Roblox Plus trial mail | `6hp723JFCvcwW23Q` | *"Receipts"* | Receipts & Subscriptions |
+| CSDD notice forwarded by Margarita (`csdd.gov.lv`) | `6hqw6mrVVcwvWjmx` | *"Reply/Do"* | Reply/Do |
+| Cloudflare "active" / "Free Plan purchased" mail | `6hr4RRr4Cw9G877x` | *"Receipts"* | Receipts & Subscriptions (moneyless row if no amount) |
+| Airbnb guest thank-you (`automated@airbnb.com`) | `6hr7cCJ6mJVj83MQ` | *"Promotions"* | Promotions & Ads |
+| MaltaPost (`mailinfo@maltapost.com`) | `6hr7wH8V3wF55V9x` | *"Promotions"* | Promotions & Ads |
+| Gmail quota blocking sweeps | `6hrHC8JvF6QP8cfQ` | *"Accept the gaps"* | keep the cadence; a blocked sweep leaves a gap |
+| Vercel PR-deploy mail (`notifications@github.com`, mimishare) | `6j4H9xFwcQCWGJ5Q` | *"leave unlabelled for now"* | stays unlabelled |
+| Notary booking (`6hq2m6q6CxmqcQ3Q`, mail `1a162e9ffd390582`) | `6hq2m6q6CxmqcQ3Q` | *"Create event"* | per-item yes: create the event if the thread can still be read and the date is future |
+| Insurance agent forwards (`inara.karole@gmail.com`) | `6jF5GPXxgq96wg7Q` | *"This requires payment"* | Needs-Payment + payment task |
+
+**Payment-loop closure moves into the hourly sweep — ANSWERED 2026-12-24 by
+Eriks**, task `6hhJvmqW9C5X5Vpx`, whose stated default was *"an hourly sweep
+may not close a payment loop"*: *"Don't wait for /start-day. If you see relative
+todoist task is closed, you can change the labels and archive that e-mails"*.
+So the sweep runs carve-out 5 (steps in `procedures/step-2-triage.md` § 3b)
+every run, after Step 1, on any `Needs-Payment` thread whose `Pay …` task with
+`ref: mail:<thread_id>` is completed. Superseded default: "an hourly `/inbox`
+run does not close a payment loop".
+
 **The auto-archive classes** — Newsletters & Learning, Promotions & Ads,
 Receipts & Subscriptions (after the ledger row is written and verified), and
 Schedule Calendar (after a calendar match, an event created on Eriks's yes, or

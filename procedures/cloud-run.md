@@ -173,6 +173,13 @@ Everything in §§ 1–2 applies; these are the differences:
    in full, including its post-actions: payment tasks, ledger rows,
    carve-out 4 archives, carve-out 6 trashes, carve-out 7 event creation.
    **Not** Step 2, 3 or 4, and no brief; the daily run owns those.
+   **ADDED 2026-12-26 — one exception: carve-out 5.** Eriks, task
+   `6hhJvmqW9C5X5Vpx`, 2026-12-24: *"Don't wait for /start-day. If you see
+   relative todoist task is closed, you can change the labels and archive that
+   e-mails"*. The sweep runs `procedures/step-2-triage.md` § 3b after Step 1
+   every run, with one `find-completed-tasks` read. Also, **Step 0 § 4 is not
+   skipped** — earlier sweeps omitted it "by omission" and left 23 answers
+   unapplied for ~40 hours.
 2. **The review task** (`procedures/step-1-inbox.md` § 5): an hourly run
    that labelled nothing leaves it alone. One that labelled something
    creates the day's task if it does not exist, otherwise posts **one**
